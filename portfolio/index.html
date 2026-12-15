@@ -120,7 +120,7 @@
       <h2 id="h-featured">Featured projects</h2>
       <div class="case-index featured-index">
         <a class="p-navy" href="#kalotoys"><span><strong>Kalotoys Warehouse Management System</strong><small>Stock balances matched across 660 simulated transactions in the 6 Nov test</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
-        <a class="p-amber" href="#hotel"><span><strong>Hotel Digital Transformation</strong><small>17.83% occupancy in October and a proposed rate change</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a class="p-amber" href="#hotel"><span><strong>Hotel Digital Transformation</strong><small>Staff took 71% of bookings. I proposed raising direct rates by 20%.</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
         <a class="p-sand" href="#banking"><span><strong>Retail Banking Lakehouse</strong><small>10,000 simulated customers and 19 of 19 quality checks passed</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
       </div>
     </div>
@@ -371,7 +371,7 @@
       <p class="employer"><strong>Software Engineering Intern, SonDoong Labs</strong><span>August to November 2026. Two client projects.</span></p>
       <p class="case-count">Two projects in this chapter</p>
       <nav class="case-index" aria-label="Projects in this chapter">
-        <a class="p-amber" href="#hotel"><b>01</b><span><strong>Hotel Digital Transformation</strong><small>Occupancy analysis and front-desk reporting</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a class="p-amber" href="#hotel"><b>01</b><span><strong>Hotel Digital Transformation</strong><small>Booking channels, direct pricing and the revenue target</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
         <a class="p-navy" href="#kalotoys"><b>02</b><span><strong>Kalotoys WMS</strong><small>Inventory modeling and stock reconciliation</small></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
       </nav>
 
@@ -387,7 +387,7 @@
             <a class="project-switch" href="#kalotoys"><span>Next project</span><strong>Kalotoys WMS</strong></a>
         </div>
         <div class="project-main" data-reveal>
-          <p class="project-lead">Found that occupancy fell to 17.83% in October 2024 and proposed a change to direct booking rates. I also helped digitize the paper booking records and validate the Power BI reports.</p>
+          <p class="project-lead">The hotel wanted to grow revenue by 20%. I found that front-desk staff handled 70.63% of bookings, so I proposed testing higher rates for walk-in and phone bookings first.</p>
           <div class="project-body">
             <figure class="gallery">
                 <button class="shot" type="button"><img src="../assets/img/hotel-overview.jpg" width="1673" height="834" loading="lazy" alt="Front-desk overview: arrivals, departures and overdue tasks (interface in Vietnamese, demo data)"><span class="shot-hint">Enlarge</span></button>
@@ -413,14 +413,15 @@
                 <button class="shot" type="button"><img src="../assets/img/hotel-architecture.webp" width="2008" height="783" loading="lazy" alt="First version, before the Fabric sync above: the app embedded Power BI reports in Import mode, so they were not real-time."><span class="shot-hint">Enlarge</span></button>
                 <figcaption>First version, before the Fabric sync above: the app embedded Power BI reports in Import mode, so they were not real-time.</figcaption>
               </figure></dd></div>
-              <div><dt>Result</dt><dd>Occupancy averaged 46.22% from June to October 2024 and fell to 17.83% in October. Front-desk staff handled 70.63% of bookings over the period. Standard and Deluxe rooms accounted for 67.53% of room nights and 66.84% of room revenue. I proposed raising walk-in and phone rates by 20% while keeping online travel agency rates unchanged.<figure class="gallery in-story">
+              <div><dt>Pricing proposal</dt><dd>The front desk handled more than twice as many bookings as all other channels combined. I proposed raising direct rates by 20% while keeping online travel agency rates unchanged.<figure class="gallery in-story">
+                <button class="shot" type="button"><img src="../assets/img/hotel-channels.webp" width="1466" height="1073" loading="lazy" alt="Front-desk staff handled 70.63% of bookings, rounded to 71% in the chart. Each online channel accounted for less than 10%."><span class="shot-hint">Enlarge</span></button>
+                <figcaption>Front-desk staff handled 70.63% of bookings, rounded to 71% in the chart. Each online channel accounted for less than 10%.</figcaption>
+              </figure></dd></div>
+              <div><dt>Break-even point</dt><dd>With the same mix of rooms, a 20% rate increase would let the hotel sell about 16.7% fewer direct room nights before direct room revenue fell. Given October’s low occupancy, I would track nights sold and net revenue across all channels, comparing the same room types and days of the week.<figure class="gallery in-story">
                 <button class="shot" type="button"><img src="../assets/img/hotel-occupancy.webp" width="1989" height="790" loading="lazy" alt="Occupancy fell to 17.83% in October, well below the 46.22% average"><span class="shot-hint">Enlarge</span></button>
                 <figcaption>Occupancy fell to 17.83% in October, well below the 46.22% average</figcaption>
-              </figure><figure class="gallery in-story">
-                <button class="shot" type="button"><img src="../assets/img/hotel-channels.webp" width="1466" height="1073" loading="lazy" alt="Front-desk staff took 70.63% of bookings (71% in the chart); no online channel passed 10%."><span class="shot-hint">Enlarge</span></button>
-                <figcaption>Front-desk staff took 70.63% of bookings (71% in the chart); no online channel passed 10%.</figcaption>
               </figure></dd></div>
-              <div><dt>Limits</dt><dd>The public demo uses sample data. The hotel’s goal of 20% revenue growth was not measured during the project; that needs actual revenue over a comparable period.</dd></div>
+              <div><dt>Limits</dt><dd>The 70.63% figure measures the share of bookings. Estimating hotel-wide growth also requires the direct channel’s share of revenue and guests’ response to higher prices. The project did not measure whether the hotel met its 20% growth target. The public demo uses sample data.</dd></div>
             </dl>
           </div>
         </div>
